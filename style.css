@@ -366,6 +366,7 @@ a:focus-visible {
 
 .contact-card strong {
   color: var(--text-main);
+  font-size: 0.92rem;
   word-break: break-word;
 }
 
